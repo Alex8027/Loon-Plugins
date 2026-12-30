@@ -1,0 +1,34 @@
+#!name = Apple TV 直连优化
+#!desc = 筛选可用视频 CDN 地址直连，保留原有授权及字幕策略。
+#!author = Alex8027
+#!tag = Apple TV
+[General]
+real-ip = vod-ap-aoc.tv.apple.com,vod-ak-aoc.tv.apple.com,vod-fa-aoc.tv.apple.com,vod-ap-amt.tv.apple.com,vod-ak-amt.tv.apple.com,vod-fa-amt.tv.apple.com,vod-ap1-aoc.tv.apple.com,vod-ap2-aoc.tv.apple.com,vod-ap-svod.tv.apple.com,vod-ak-svod.tv.apple.com,linear-ap-p-har-prod-a.tv.apple.com,linear-ap-p-har-prod-b.tv.apple.com,linear-ak-p-har-prod-a.tv.apple.com
+[Rule]
+DOMAIN,vod-ap-aoc.tv.apple.com,DIRECT
+DOMAIN,vod-ak-aoc.tv.apple.com,DIRECT
+DOMAIN,vod-fa-aoc.tv.apple.com,DIRECT
+DOMAIN,vod-ap-amt.tv.apple.com,DIRECT
+DOMAIN,vod-ak-amt.tv.apple.com,DIRECT
+DOMAIN,vod-fa-amt.tv.apple.com,DIRECT
+DOMAIN,vod-ap1-aoc.tv.apple.com,DIRECT
+DOMAIN,vod-ap2-aoc.tv.apple.com,DIRECT
+DOMAIN,vod-ap-svod.tv.apple.com,DIRECT
+DOMAIN,vod-ak-svod.tv.apple.com,DIRECT
+DOMAIN,linear-ap-p-har-prod-a.tv.apple.com,DIRECT
+DOMAIN,linear-ap-p-har-prod-b.tv.apple.com,DIRECT
+DOMAIN,linear-ak-p-har-prod-a.tv.apple.com,DIRECT
+[Host]
+vod-ap-aoc.tv.apple.com = "17.253.85.144,17.253.85.146,199.232.163.6"
+vod-ak-aoc.tv.apple.com = "184.27.185.83,184.27.185.94,23.32.91.22"
+vod-fa-aoc.tv.apple.com = "199.232.163.6,151.101.3.6"
+vod-ap-amt.tv.apple.com = "17.253.85.144,17.253.85.145,199.232.163.6"
+vod-ak-amt.tv.apple.com = "184.27.185.84,184.27.185.92,23.32.91.7,23.32.91.9"
+vod-fa-amt.tv.apple.com = 199.232.163.6
+vod-ap1-aoc.tv.apple.com = "17.253.85.143,17.253.85.146"
+vod-ap2-aoc.tv.apple.com = "17.253.85.143,17.253.85.144"
+vod-ap-svod.tv.apple.com = "17.253.85.146,17.253.85.143"
+vod-ak-svod.tv.apple.com = "184.27.185.69,184.27.185.70,184.27.185.75,184.27.185.78,184.27.185.81,184.27.185.82"
+linear-ap-p-har-prod-a.tv.apple.com = "17.253.85.143,17.253.85.145"
+linear-ap-p-har-prod-b.tv.apple.com = "17.253.85.143,17.253.85.145"
+linear-ak-p-har-prod-a.tv.apple.com = "184.27.185.199,184.27.185.201"
