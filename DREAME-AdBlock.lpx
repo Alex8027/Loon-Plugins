@@ -1,0 +1,9 @@
+#!name = DREAME 去广告（商城资源测试）
+#!desc = 仅试拦商城资源域名以验证推广图片来源；可能影响商城图片。关闭插件即可恢复。
+#!author = Dot
+#!system = iOS,iPadOS
+#!date = 2026-12-30
+#!tag = 去广告
+
+[Rule]
+DOMAIN,cdn-cn-oss-dreame-store.dreame.tech,REJECT
