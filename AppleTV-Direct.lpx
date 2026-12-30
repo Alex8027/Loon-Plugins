@@ -2,6 +2,7 @@
 #!desc = 筛选可用视频 CDN 地址直连，保留原有授权及字幕策略。
 #!author = Alex8027
 #!tag = Apple TV
+#!icon = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple_TV.png
 [General]
 real-ip = vod-ap-aoc.tv.apple.com,vod-ak-aoc.tv.apple.com,vod-fa-aoc.tv.apple.com,vod-ap-amt.tv.apple.com,vod-ak-amt.tv.apple.com,vod-fa-amt.tv.apple.com,vod-ap1-aoc.tv.apple.com,vod-ap2-aoc.tv.apple.com,vod-ap-svod.tv.apple.com,vod-ak-svod.tv.apple.com,linear-ap-p-har-prod-a.tv.apple.com,linear-ap-p-har-prod-b.tv.apple.com,linear-ak-p-har-prod-a.tv.apple.com
 [Rule]
